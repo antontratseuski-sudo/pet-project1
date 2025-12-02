@@ -1,0 +1,82 @@
+┣ 📂.github
+┃ ┗ 📂workflows
+┃   ┗ 📜playwright.yml
+┣ 📂.husky
+┃ ┣ 📂_
+┃ ┃ ┣ 📜.gitignore
+┃ ┃ ┣ 📜applypatch-msg
+┃ ┃ ┣ 📜commit-msg
+┃ ┃ ┣ 📜h
+┃ ┃ ┣ 📜husky.sh
+┃ ┃ ┣ 📜post-applypatch
+┃ ┃ ┣ 📜post-checkout
+┃ ┃ ┣ 📜post-commit
+┃ ┃ ┣ 📜post-merge
+┃ ┃ ┣ 📜post-rewrite
+┃ ┃ ┣ 📜pre-applypatch
+┃ ┃ ┣ 📜pre-auto-gc
+┃ ┃ ┣ 📜pre-commit
+┃ ┃ ┣ 📜pre-merge-commit
+┃ ┃ ┣ 📜pre-push
+┃ ┃ ┣ 📜pre-rebase
+┃ ┃ ┗ 📜prepare-commit-msg
+┃ ┗ 📜pre-commit
+┣ 📂playwright-report
+┃ ┗ 📜index.html
+┣ 📂src
+┃ ┣ 📂clients
+┃ ┃ ┣ 📜BaseApiClient.ts
+┃ ┃ ┣ 📜ClientManager.ts
+┃ ┃ ┣ 📜LabelClient.ts
+┃ ┃ ┣ 📜PublicClientManager.ts
+┃ ┃ ┣ 📜ReleaseClient.ts
+┃ ┃ ┣ 📜ReleaseRatingByUserClient.ts
+┃ ┃ ┗ 📜WantlistClient.ts
+┃ ┣ 📂fixtures
+┃ ┃ ┗ 📜fixtures.ts
+┃ ┣ 📂pages
+┃ ┃ ┣ 📂components
+┃ ┃ ┃ ┣ 📜CookieBanner.ts
+┃ ┃ ┃ ┗ 📜Header.ts
+┃ ┃ ┣ 📜BasePage.ts
+┃ ┃ ┣ 📜LoginPage.ts
+┃ ┃ ┣ 📜ReleasePage.ts
+┃ ┃ ┗ 📜WantlistPage.ts
+┃ ┣ 📂services
+┃ ┃ ┣ 📜AuthService.ts
+┃ ┃ ┣ 📜ReleaseService.ts
+┃ ┃ ┗ 📜WantlistService.ts
+┃ ┣ 📂types
+┃ ┃ ┣ 📂api
+┃ ┃ ┃ ┣ 📜label.schema.ts
+┃ ┃ ┃ ┣ 📜release.dto.ts
+┃ ┃ ┃ ┣ 📜releaseRatingByUser.dto.ts
+┃ ┃ ┃ ┗ 📜wantlist.dto.ts
+┃ ┃ ┗ 📜LoginCredentials.type.ts
+┃ ┗ 📂utils
+┃   ┗ 📜Web.ts
+┣ 📂test-results
+┃ ┗ 📜.last-run.json
+┣ 📂tests
+┃ ┣ 📂api
+┃ ┃ ┣ 📜release.api.spec.ts
+┃ ┃ ┗ 📜wantlist.api.spec.ts
+┃ ┣ 📂ui
+┃ ┃ ┣ 📂authenticated
+┃ ┃ ┃ ┣ 📜release.spec.ts
+┃ ┃ ┃ ┗ 📜wantlist.spec.ts
+┃ ┃ ┣ 📂guest
+┃ ┃ ┃ ┗ 📜login.guest.spec.ts
+┃ ┃ ┗ 📂logout
+┃ ┃   ┗ 📜logout.auth.spec.ts
+┃ ┗ 📜invalid-release-data.ts
+┣ 📜.env
+┣ 📜.gitignore
+┣ 📜.prettierignore
+┣ 📜eslint.config.js
+┣ 📜global-setup.ts
+┣ 📜global-teardown.ts
+┣ 📜package.json
+┣ 📜playwright.config.ts
+┣ 📜README.md
+┗ 📜tsconfig.json
